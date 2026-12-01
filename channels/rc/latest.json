@@ -1,19 +1,19 @@
 {
-  "version": "0.10.0-rc.3",
-  "notes": "Foxy 0.10.0-rc.3. On a Mac, install from the .dmg; on Windows, from the -setup.exe for your processor.",
-  "pub_date": "2026-12-01T18:14:19Z",
+  "version": "0.10.0-rc.4",
+  "notes": "Foxy 0.10.0-rc.4. On a Mac, install from the .dmg; on Windows, from the -setup.exe for your processor.",
+  "pub_date": "2026-12-01T21:32:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTZaNzJ3ZjhFK2ZCK3JYZkF4STFrSENma2wvMjdBbktZSWVWY2YvNGRuSlJKNkZZN0xPSUtEY0hTSGUyYWNncUU2ZGhVbitLa3laRm0vTm01NEg3WnhHcFQ5TitkMUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzODc1CWZpbGU6Rm94eS5hcHAudGFyLmd6CnFFSHZuVW0rWm1BM0ltalhCVWtzNjVMeFBhNTYxSHB4dHdnaFVtWmpKbG5sKzJWOHVTbDRqTmN3Qm5aQ09BU0pHYWFIYVZhZE04RkZnNDBSSEQ2Q0NnPT0K",
-      "url": "https://github.com/Seedext-Team/foxy-desktop-releases/releases/download/v0.10.0-rc.3/Foxy_0.10.0-rc.3_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTZaNzJ3ZjhFK2Y1bmI0Nmh5OWJWc0F6OTJkM3E1U2Y0elloWHF0ZGlweWV6SG5JOWMrZysxR2VQQ2ZmUzA3R005eHNXOGJCZDAwNXA2MXV2NDJmNk82TkZPNDA3dHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU4NTc3CWZpbGU6Rm94eS5hcHAudGFyLmd6CjdLU0FVZUZGRkZxUjM2SWFLOGt0T1lBd3RISXBRbUNmaFoyODlrbU5SY0RCTms2azhEcnd6MWlTc0M5RUhnWmV3d21HTStkV1B2a2RyeXlodmpQckFnPT0K",
+      "url": "https://github.com/Seedext-Team/foxy-desktop-releases/releases/download/v0.10.0-rc.4/Foxy_0.10.0-rc.4_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTZaNzJ3ZjhFK2ZzNThvbWJmcUIxNitRRDArL0xDRzZQMHRhaytmaFVIYTBsSTZocCt0SXZDTzJjQ2pKaHFZK0RBWTJ2THFjZE5rUWdjUW5kdjBKL0Rza1BBd0J4cXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ1ODAxCWZpbGU6Rm94eV8wLjEwLjAtcmMuM194NjQtc2V0dXAuZXhlCndhSzVESFdmY3lrOEpZVTFadjRCOFpJU1l6YWQ0WExLMkVYYTJNUk9KWEdGd0VCSzlnb2phdnljSVB5azdPYkFsMU1nUnVGZ0NieTV2WTRjUUllTUNRPT0K",
-      "url": "https://github.com/Seedext-Team/foxy-desktop-releases/releases/download/v0.10.0-rc.3/Foxy_0.10.0-rc.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTZaNzJ3ZjhFK2NoTGM1bXlBSEZQaEZBR3Boem5ZcFRYZU9EMzFiNTRLa0cyUW1Cd2wyUVJNakhQNXpPMG1Hcko1Z3orVmhDSFBDcTlaMFh3S0FVVERDOForV2d2YVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYwNTcxCWZpbGU6Rm94eV8wLjEwLjAtcmMuNF94NjQtc2V0dXAuZXhlCk9GbzZzTjNZVXRLUU1rYXJZcXRYZXF3clZmMHJ2K3hTUC9UeFJjTVUzZThZbURHNERpN2lJeTV6RjJpbjVmaVlVVm5IT2phUHZiQ2k4Z21ONUFQbEJBPT0K",
+      "url": "https://github.com/Seedext-Team/foxy-desktop-releases/releases/download/v0.10.0-rc.4/Foxy_0.10.0-rc.4_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTZaNzJ3ZjhFK1lmb0FNUnlTN2NQbm42b2VQaWdPZWJvZFFiQmdmOGN0cVZpajRTT2w0TU8rclJ5eW1kSEFTUVI4dDBCQnI4S1pGS3R3ZmFuNktObWNCdTlNQ0VDM2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2MDY2CWZpbGU6Rm94eV8wLjEwLjAtcmMuM19hcm02NC1zZXR1cC5leGUKZlVkY0RaNHZnVlgwMlJYR0ZnVngydzFYam9iMCtWZStzNVBmMVZGTDZ1NUFoWU1tUlROK1BETjZha3VaVlE0cU80dzRLUzRKenFCQVdOSEhOOVZBRGc9PQo=",
-      "url": "https://github.com/Seedext-Team/foxy-desktop-releases/releases/download/v0.10.0-rc.3/Foxy_0.10.0-rc.3_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURTZaNzJ3ZjhFK2ZnQklQbjIvTzFPbDVjamVCcndsU1FqczNJQTFuOXNGOTh1VTlvWlQ2ZW1rVFFCRmE2ZWkvdCtlVXFBK2JFVGU0WFg1MmlTc1ZDSXJhUEVXQ2hiZ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYwMzY5CWZpbGU6Rm94eV8wLjEwLjAtcmMuNF9hcm02NC1zZXR1cC5leGUKaWJUcEdPMTdHRmUxWnFzSDArRzJIMVQ2ZmFSNmYydEpDejVDTEpQRjJBNmtXQktqRk11U3VmK2pkRnJuRkpZazlBU0lpbWs5NnNZLzJzOUU4SlUyRFE9PQo=",
+      "url": "https://github.com/Seedext-Team/foxy-desktop-releases/releases/download/v0.10.0-rc.4/Foxy_0.10.0-rc.4_arm64-setup.exe"
     }
   }
 }
